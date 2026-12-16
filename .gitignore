@@ -1,0 +1,64 @@
+# Public code-only release: exclude manuscripts, figures, and documents
+manuscript/
+figures/
+reproducibility/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tex
+*.bib
+*.zip
+
+# Never commit datasets, result tables, captures, streams, or model outputs
+data/raw/
+data/samples/
+results/
+results_*/
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.xls
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pcap
+*.pcapng
+*.bin
+capture.labels.csv
+
+# Generated experiment outputs and local logs
+logs/
+validity_gate_audit.csv
+*.log
+
+# Local configuration and credentials
+*.local.yaml
+*.local.yml
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db
